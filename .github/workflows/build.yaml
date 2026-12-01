@@ -65,7 +65,7 @@ jobs:
       # accepts, so take the channel the way Jellyfin's own CI does.
       - uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: '10.0.x'
+          dotnet-version: '11.0.x'
 
       # The dlls are architecture-neutral IL, so they run on the image's runtime as is.
       # Analyzers off: a newer SDK on the 10.0.x channel turns rules like CA1860 into errors
