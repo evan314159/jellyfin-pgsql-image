@@ -13,6 +13,12 @@
   "rebaseWhen": "conflicted",
   "packageRules": [
     {
+      "description": "The SDK major must match the net10.0 target and the runtime in the jellyfin/jellyfin base image, so it moves with Jellyfin, not on its own.",
+      "matchPackageNames": ["dotnet-sdk"],
+      "matchUpdateTypes": ["major"],
+      "enabled": false
+    },
+    {
       "description": "Tag bumps stay manual; pin/digest refreshes and action updates are safe to merge once the PR build passes.",
       "matchManagers": [
         "github-actions"
